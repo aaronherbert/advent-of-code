@@ -1,0 +1,230 @@
+{
+  "accepted_parts": 2,
+  "checked_at": "2026-12-06T13:43:26+00:00",
+  "day": 6,
+  "generated_at": "2026-12-06T13:31:06+00:00",
+  "generation": {
+    "bash": {
+      "cache_creation_tokens": 7595,
+      "cache_read_tokens": 0,
+      "input_tokens": 6,
+      "output_tokens": 5851,
+      "requests": 3,
+      "seconds": 45.401
+    },
+    "c": {
+      "cache_creation_tokens": 3900,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 5798,
+      "requests": 2,
+      "seconds": 39.277
+    },
+    "cpp": {
+      "cache_creation_tokens": 3848,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3553,
+      "requests": 2,
+      "seconds": 26.699
+    },
+    "csharp": {
+      "cache_creation_tokens": 3865,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3046,
+      "requests": 2,
+      "seconds": 22.442
+    },
+    "csharp-aot": {
+      "cache_creation_tokens": 3996,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3167,
+      "requests": 2,
+      "seconds": 22.383
+    },
+    "dart": {
+      "cache_creation_tokens": 9778,
+      "cache_read_tokens": 0,
+      "input_tokens": 8,
+      "output_tokens": 4658,
+      "requests": 4,
+      "seconds": 33.56
+    },
+    "elixir": {
+      "cache_creation_tokens": 7468,
+      "cache_read_tokens": 0,
+      "input_tokens": 6,
+      "output_tokens": 5520,
+      "requests": 3,
+      "seconds": 42.405
+    },
+    "fortran": {
+      "cache_creation_tokens": 3914,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 7613,
+      "requests": 2,
+      "seconds": 55.27
+    },
+    "gleam": {
+      "cache_creation_tokens": 8725,
+      "cache_read_tokens": 0,
+      "input_tokens": 6,
+      "output_tokens": 6878,
+      "requests": 3,
+      "seconds": 46.551
+    },
+    "go": {
+      "cache_creation_tokens": 3776,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3578,
+      "requests": 2,
+      "seconds": 25.36
+    },
+    "haskell": {
+      "cache_creation_tokens": 3920,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3701,
+      "requests": 2,
+      "seconds": 29.527
+    },
+    "java": {
+      "cache_creation_tokens": 3804,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 4357,
+      "requests": 2,
+      "seconds": 30.976
+    },
+    "javascript": {
+      "cache_creation_tokens": 3771,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2831,
+      "requests": 2,
+      "seconds": 22.572
+    },
+    "julia": {
+      "cache_creation_tokens": 3807,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3645,
+      "requests": 2,
+      "seconds": 28.799
+    },
+    "kotlin": {
+      "cache_creation_tokens": 3872,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3390,
+      "requests": 2,
+      "seconds": 26.457
+    },
+    "lua": {
+      "cache_creation_tokens": 3809,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3241,
+      "requests": 2,
+      "seconds": 24.049
+    },
+    "ocaml": {
+      "cache_creation_tokens": 7462,
+      "cache_read_tokens": 0,
+      "input_tokens": 6,
+      "output_tokens": 5593,
+      "requests": 3,
+      "seconds": 39.191
+    },
+    "perl": {
+      "cache_creation_tokens": 3765,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2815,
+      "requests": 2,
+      "seconds": 22.122
+    },
+    "php": {
+      "cache_creation_tokens": 3826,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3289,
+      "requests": 2,
+      "seconds": 25.671
+    },
+    "python": {
+      "cache_creation_tokens": 3780,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2495,
+      "requests": 2,
+      "seconds": 22.505
+    },
+    "r": {
+      "cache_creation_tokens": 3871,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3676,
+      "requests": 2,
+      "seconds": 28.082
+    },
+    "ruby": {
+      "cache_creation_tokens": 3791,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2252,
+      "requests": 2,
+      "seconds": 18.957
+    },
+    "rust": {
+      "cache_creation_tokens": 3824,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3475,
+      "requests": 2,
+      "seconds": 24.85
+    },
+    "scala": {
+      "cache_creation_tokens": 3872,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3055,
+      "requests": 2,
+      "seconds": 22.835
+    },
+    "swift": {
+      "cache_creation_tokens": 3892,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3651,
+      "requests": 2,
+      "seconds": 26.057
+    },
+    "typescript": {
+      "cache_creation_tokens": 3999,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 3131,
+      "requests": 2,
+      "seconds": 24.391
+    },
+    "zig": {
+      "cache_creation_tokens": 3843,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 5332,
+      "requests": 2,
+      "seconds": 36.019
+    }
+  },
+  "model": "claude-sonnet-5-5",
+  "parts": 2,
+  "parts_generated": 2,
+  "published_at": "2026-12-06T13:45:23+00:00",
+  "title": "Obscured Airfield",
+  "year": 2026
+}
