@@ -1,0 +1,795 @@
+{
+  "generated_at": "2026-12-07T07:20:19+00:00",
+  "languages": {
+    "bash": {
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.0019995,
+        "user": 0.514384
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "bdd918a15f1617d106af5681b3aa79f33d68877f7e79724b9431a1c161565a25",
+      "stats": {
+        "cold": 0.5199611920000962,
+        "mean": 0.5126685019999968,
+        "median": 0.5161154270000452,
+        "min": 0.4989048659999753,
+        "n": 5,
+        "stdev": 0.008865736216667202
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu)"
+    },
+    "c": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 0.13768282600005932
+      },
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.0034955,
+        "user": 0.0200025
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "dbd3281afebedd194fa04ba9a1cac92c3036793356c6c39698ca374336bf953e",
+      "stats": {
+        "cold": 0.02499809500000083,
+        "mean": 0.02426630160002787,
+        "median": 0.023891380999998546,
+        "min": 0.023817438000037328,
+        "n": 5,
+        "stdev": 0.0005733205248257309
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    },
+    "cpp": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 2.7777916260000097
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.002508,
+        "user": 0.012372999999999999
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "a801428c85f5e7301f57c41f02dc7aa2d52ec7add8e926f7b370aecd22f98e88",
+      "stats": {
+        "cold": 0.015393036000034499,
+        "mean": 0.015791246200001295,
+        "median": 0.015419316000020444,
+        "min": 0.01536670600000889,
+        "n": 5,
+        "stdev": 0.0008384993328815941
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    },
+    "csharp": {
+      "build": {
+        "log": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:02.75",
+        "ok": true,
+        "seconds": 3.7710139079999863
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0279705,
+        "user": 0.09528999999999999
+      },
+      "error": "",
+      "max_rss_mb": 43.87890625,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "8dd311e1365832ba6be8cd1fe8500bf1cd77e48ca2c93f419f0136c5fa0bfd35",
+      "stats": {
+        "cold": 0.10346079199996439,
+        "mean": 0.1542699540000058,
+        "median": 0.15572597700003143,
+        "min": 0.1459065860000237,
+        "n": 5,
+        "stdev": 0.006324004999973553
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "11.0.100"
+    },
+    "csharp-aot": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 12.82036866300001
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0046075,
+        "user": 0.006252
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "7858d2bf017839468db0b05d33ba830f7e56fadef451082ac4529260e14d3062",
+      "stats": {
+        "cold": 0.013661157000001367,
+        "mean": 0.012116743799992946,
+        "median": 0.012205576000042129,
+        "min": 0.01044484400000556,
+        "n": 5,
+        "stdev": 0.001051740976486896
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "11.0.100"
+    },
+    "dart": {
+      "build": {
+        "log": "Generated: /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day07/dart/solution",
+        "ok": true,
+        "seconds": 1.4581980140000042
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0375125,
+        "user": 0.008555
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "7a9093dc6da9d30bf15e9fdef62e042e7cdfb712efc32275c34834c3bbf6dfa1",
+      "stats": {
+        "cold": 0.04751051300002018,
+        "mean": 0.0471630880000248,
+        "median": 0.04735412700000552,
+        "min": 0.04624227500005418,
+        "n": 5,
+        "stdev": 0.0009283255949590384
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Dart SDK version: 3.14.2 (stable) (Tue Dec 1 00:07:37 2026 -0800) on \"linux_x64\""
+    },
+    "elixir": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.124248,
+        "user": 0.5648925
+      },
+      "error": "",
+      "max_rss_mb": 81.390625,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "46c8666bb829a7e346d684aaf86b113a1d8fc5169bf228841a19415bec77351d",
+      "stats": {
+        "cold": 0.5951778049999916,
+        "mean": 0.5580104583999855,
+        "median": 0.5608336089999852,
+        "min": 0.5261301349999599,
+        "n": 5,
+        "stdev": 0.022026264136225996
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Erlang/OTP 27 [erts-15.2.7.15] [source] [64-bit] [smp:2:2] [ds:2:2:10] [async-threads:1] [jit:ns]"
+    },
+    "fortran": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 0.14277488599998378
+      },
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.002629,
+        "user": 0.0010165
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "dc8c0fcd85fec4dd2fa195e1ee594656d0a617b8b12fe26ede8abdc5bd69e1be",
+      "stats": {
+        "cold": 0.003674116999945909,
+        "mean": 0.004454803200019342,
+        "median": 0.00471503100004611,
+        "min": 0.0035580709999294413,
+        "n": 5,
+        "stdev": 0.0005094969387628573
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
+    },
+    "gleam": {
+      "build": {
+        "log": "Resolving versions\nDownloading packages\n Downloaded 1 package in 0.00s\n      Added gleam_stdlib v1.3.0\n  Compiling gleam_stdlib\n  Compiling solution\n   Compiled in 0.69s\n   Exported solution\n\nYour Erlang shipment has been generated to /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day07/gleam/build/erlang-shipment.\n\nIt can be copied to a compatible server with Erlang installed and run with\none of the following scripts:\n    - entrypoint.ps1 (PowerShell script)\n    - entrypoint.sh (POSIX Shell script)",
+        "ok": true,
+        "seconds": 1.021990972000026
+      },
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.07363249999999999,
+        "user": 0.190294
+      },
+      "error": "",
+      "max_rss_mb": 60.15234375,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "0db3c68e97887dcea11e66995b1180a6f62bca29e4a2db7bb05c83edbacb666e",
+      "stats": {
+        "cold": 1.1876991780000026,
+        "mean": 1.1986194344000296,
+        "median": 1.1951292150000654,
+        "min": 1.191328598000041,
+        "n": 5,
+        "stdev": 0.007961319714676738
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "gleam 1.19.2"
+    },
+    "go": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 10.391280148999954
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0020035,
+        "user": 0.003824
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "d8462c2373435cedcac91de57ac99e8a6210d3ff3eb2e4a223321b624bee17f8",
+      "stats": {
+        "cold": 0.006773253000005752,
+        "mean": 0.006055455000011989,
+        "median": 0.005617265000012139,
+        "min": 0.00559510099998306,
+        "n": 5,
+        "stdev": 0.000616530266195303
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "go version go1.27.4 linux/amd64"
+    },
+    "haskell": {
+      "build": {
+        "log": "[1 of 2] Compiling Main             ( solution.hs, obj/Main.o )\n[2 of 2] Linking solution",
+        "ok": true,
+        "seconds": 1.0040965109999433
+      },
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.0042085,
+        "user": 0.0055249999999999995
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "8991907aaaf2ac30ddf06583f0d825e9f98a8604f332c9f29f256b624aeac234",
+      "stats": {
+        "cold": 0.01426625800002057,
+        "mean": 0.010675518399989415,
+        "median": 0.01024118999998791,
+        "min": 0.009895125999946686,
+        "n": 5,
+        "stdev": 0.0008611532860713679
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "The Glorious Glasgow Haskell Compilation System, version 9.14.1"
+    },
+    "java": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 0.8097083010000006
+      },
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.029200999999999998,
+        "user": 0.14102399999999998
+      },
+      "error": "",
+      "max_rss_mb": 45.53515625,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "8151d20c7c2873104bd289b404375c015206904f5d06fc656f82f30741cc628b",
+      "stats": {
+        "cold": 0.1384365669999852,
+        "mean": 0.14302544140002738,
+        "median": 0.1402877250000074,
+        "min": 0.13583516200003487,
+        "n": 5,
+        "stdev": 0.009538649113737446
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "openjdk version \"21.0.13.1\" 2026-11-17 LTS"
+    },
+    "javascript": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.021213999999999997,
+        "user": 0.054583999999999994
+      },
+      "error": "",
+      "max_rss_mb": 63.92578125,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "8829f09e24b913ac4a6f6994d6f59e5968936b7126e1c641b0dc9f438d528ad8",
+      "stats": {
+        "cold": 0.06181050499998264,
+        "mean": 0.05878145500000755,
+        "median": 0.05941695600000685,
+        "min": 0.05492291100000557,
+        "n": 5,
+        "stdev": 0.0035675281668724394
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "v24.22.3"
+    },
+    "julia": {
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.100945,
+        "user": 0.941672
+      },
+      "error": "",
+      "max_rss_mb": 267.5625,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "3914addeed41a274cad4c8dc9c2626da62178dedfddc7435701783c75dfd1057",
+      "stats": {
+        "cold": 1.0474144410000008,
+        "mean": 1.0463989057999696,
+        "median": 1.0452543929999365,
+        "min": 1.0309112599999253,
+        "n": 5,
+        "stdev": 0.01261543137986297
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "julia version 1.11.9"
+    },
+    "kotlin": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 6.255419569999958
+      },
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.035560499999999995,
+        "user": 0.188336
+      },
+      "error": "",
+      "max_rss_mb": 55.578125,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "f2af94ea9ef13a9141255f462409eb0f8a8aa0490a113d78994384be75b9156e",
+      "stats": {
+        "cold": 0.17386588600004416,
+        "mean": 0.1668589973999815,
+        "median": 0.16086661399992863,
+        "min": 0.15842876599992906,
+        "n": 5,
+        "stdev": 0.01366184073970311
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "info: kotlinc-jvm 2.4.21 (JRE 21.0.13.1+2-LTS)"
+    },
+    "lua": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.001504,
+        "user": 0.036781499999999995
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "9f2777cb9f1b9d5da75614cec1433790f8b767bfa6a1b80b807cf6ef6527cbea",
+      "stats": {
+        "cold": 0.037738157000035244,
+        "mean": 0.038969986400002196,
+        "median": 0.03901902400002655,
+        "min": 0.03789055799995822,
+        "n": 5,
+        "stdev": 0.0007535136346216825
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Lua 5.4.6  Copyright (C) 1994-2023 Lua.org, PUC-Rio"
+    },
+    "ocaml": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 0.14603918699992846
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0029959999999999995,
+        "user": 0.0079895
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "7daa75a96b66f8331cbd293de354aee5b751dcee54f0bc2c18b24cf47607eac7",
+      "stats": {
+        "cold": 0.012228996999965602,
+        "mean": 0.011963207199983117,
+        "median": 0.012153513000043858,
+        "min": 0.011147111000013865,
+        "n": 5,
+        "stdev": 0.00045669673654085807
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "4.14.1"
+    },
+    "perl": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.013462499999999999,
+        "user": 0.1792845
+      },
+      "error": "",
+      "max_rss_mb": 24.77734375,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "89fa46fee2fcc948d77a5e40e63a0a30b9c5297edf3d9f691b65e42f73550a20",
+      "stats": {
+        "cold": 0.21727207399999315,
+        "mean": 0.19859114259998023,
+        "median": 0.19439277099996843,
+        "min": 0.1889959109999495,
+        "n": 5,
+        "stdev": 0.014231038038985117
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "v5.38.2"
+    },
+    "php": {
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.021161,
+        "user": 0.020154
+      },
+      "error": "",
+      "max_rss_mb": 47.6953125,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "475676a3ae5f98052d6cb745f26c0757e5c1a4141791644a4ada18955015bbd9",
+      "stats": {
+        "cold": 0.04137148500001331,
+        "mean": 0.04187822199999118,
+        "median": 0.04239757699997426,
+        "min": 0.040383130999998684,
+        "n": 5,
+        "stdev": 0.0009640319677589236
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)"
+    },
+    "python": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.004998,
+        "user": 0.05705
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "c1b3dc69cb01beb7831b876c07b91eb96824121f7d916b8e60d81116374f4594",
+      "stats": {
+        "cold": 0.05956214499997259,
+        "mean": 0.06434451299996909,
+        "median": 0.06235243499997978,
+        "min": 0.061654028000020844,
+        "n": 5,
+        "stdev": 0.003970987779282187
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Python 3.12.16"
+    },
+    "r": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.14865099999999998,
+        "user": 0.7715715
+      },
+      "error": "",
+      "max_rss_mb": 138.19921875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "61e47e26cde563c3b23c32f5094d250da4e51c7a16bd0af405b3e4a439e3dbe6",
+      "stats": {
+        "cold": 0.9673328449999872,
+        "mean": 0.9249502204000237,
+        "median": 0.9177899770000408,
+        "min": 0.9053588419999983,
+        "n": 5,
+        "stdev": 0.018132301063045468
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Rscript (R) version 4.3.3 (2024-02-29)"
+    },
+    "ruby": {
+      "correct": [
+        true,
+        false
+      ],
+      "cpu": {
+        "sys": 0.018976,
+        "user": 0.039448
+      },
+      "error": "",
+      "max_rss_mb": 31.15234375,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "a868f1a721fba642852da9bbc2b2582730a17bd246db5d98f11e95af259fc18f",
+      "stats": {
+        "cold": 0.06078557000000728,
+        "mean": 0.05892362160002449,
+        "median": 0.05873352600008275,
+        "min": 0.058663900999931684,
+        "n": 5,
+        "stdev": 0.00048658171184680696
+      },
+      "status": "ok",
+      "verdict": "wrong",
+      "version": "ruby 3.2.3 (2024-01-18 revision 52bb2ac0a6) [x86_64-linux-gnu]"
+    },
+    "rust": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 7.661887845000024
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.001418,
+        "user": 0.0024595
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "01dead82b88439386b9b77e5406e0dedb4828916c8e11482983ba27a944c1d26",
+      "stats": {
+        "cold": 0.004769581999994443,
+        "mean": 0.004605712199986556,
+        "median": 0.004605233999996017,
+        "min": 0.0045981729999766685,
+        "n": 5,
+        "stdev": 5.229795995051937e-06
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+    },
+    "scala": {
+      "build": {
+        "log": "\u001b[90mCompiling project (Scala 3.10.1, JVM (21))\u001b[0m\n[\u001b[33mwarn\u001b[0m] ./solution.scala:98:70\n[\u001b[33mwarn\u001b[0m] Non local returns are no longer supported; use `boundary` and `boundary.break` in `scala.util` instead\n[\u001b[33mwarn\u001b[0m]       for (j <- 0 until n) if (j != ci && math.abs(a(pr)(j)) > 1e-7) return \"?\"\n[\u001b[33mwarn\u001b[0m]                                                                      ^^^^^^^^^^\n\u001b[90mCompiled project (Scala 3.10.1, JVM (21))\u001b[0m\nWrote /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day07/scala/solution.jar, run it with\n  ./solution.jar",
+        "ok": true,
+        "seconds": 2.9967480060000753
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.060558999999999995,
+        "user": 0.528848
+      },
+      "error": "",
+      "max_rss_mb": 73.2265625,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "b77dc563513cd1aee2347a43f141d2ba0ce7b98169390bd56f07f4c4817ec40a",
+      "stats": {
+        "cold": 0.438161263999973,
+        "mean": 0.39569046059998525,
+        "median": 0.3972335319999729,
+        "min": 0.3692644760000121,
+        "n": 5,
+        "stdev": 0.0209621138888024
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Scala CLI version: 1.19.0"
+    },
+    "swift": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 2.7917499179999936
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0053855,
+        "user": 0.0236455
+      },
+      "error": "",
+      "max_rss_mb": 20.82421875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "4dc7ef2afa0d816ecef6fddd858ed21cd18de49d1a3a4bad659bdae963b319f2",
+      "stats": {
+        "cold": 0.02938843000003999,
+        "mean": 0.029247029600003315,
+        "median": 0.029264151999996102,
+        "min": 0.02816406800002369,
+        "n": 5,
+        "stdev": 0.0007366041955919035
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "Swift version 6.0.3 (swift-6.0.3-RELEASE)"
+    },
+    "typescript": {
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.033380499999999994,
+        "user": 0.1403435
+      },
+      "error": "",
+      "max_rss_mb": 82.13671875,
+      "repairs": 0,
+      "run_id": "47769308177",
+      "sha": "0d931a42d7216c2cc1a2a246095271ca8d7bfedd18ee931532ed6c401883c121",
+      "stats": {
+        "cold": 0.17800489600000446,
+        "mean": 0.17329361579999158,
+        "median": 0.16799769299996115,
+        "min": 0.165186593000044,
+        "n": 5,
+        "stdev": 0.008768244021607809
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "v24.22.3"
+    },
+    "zig": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 1.262861316999988
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0049865,
+        "user": 0.0125445
+      },
+      "error": "",
+      "max_rss_mb": 18.9296875,
+      "repairs": 2,
+      "run_id": "47769308177",
+      "sha": "5d61cf4bb80895a321fa8eafc7da727f77b044e30f1698abb85eaad946eaa656",
+      "stats": {
+        "cold": 0.01867184900004304,
+        "mean": 0.01862664620000487,
+        "median": 0.018639068999959818,
+        "min": 0.018593108999994,
+        "n": 5,
+        "stdev": 2.719845862880167e-05
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "0.14.1"
+    }
+  },
+  "runner": {
+    "ci": true,
+    "cores": 2,
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
+    "python": "3.12.16",
+    "run_id": "47769308177"
+  }
+}
