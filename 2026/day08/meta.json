@@ -1,0 +1,230 @@
+{
+  "accepted_parts": 2,
+  "checked_at": "2026-12-09T20:35:14+00:00",
+  "day": 8,
+  "generated_at": "2026-12-08T07:17:11+00:00",
+  "generation": {
+    "bash": {
+      "cache_creation_tokens": 5261,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1997,
+      "requests": 2,
+      "seconds": 20.231
+    },
+    "c": {
+      "cache_creation_tokens": 5211,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2562,
+      "requests": 2,
+      "seconds": 21.341
+    },
+    "cpp": {
+      "cache_creation_tokens": 5159,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2071,
+      "requests": 2,
+      "seconds": 19.399
+    },
+    "csharp": {
+      "cache_creation_tokens": 5178,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2029,
+      "requests": 2,
+      "seconds": 19.331
+    },
+    "csharp-aot": {
+      "cache_creation_tokens": 5307,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1923,
+      "requests": 2,
+      "seconds": 16.354
+    },
+    "dart": {
+      "cache_creation_tokens": 5162,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1851,
+      "requests": 2,
+      "seconds": 17.402
+    },
+    "elixir": {
+      "cache_creation_tokens": 5260,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2080,
+      "requests": 2,
+      "seconds": 18.376
+    },
+    "fortran": {
+      "cache_creation_tokens": 5228,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2840,
+      "requests": 2,
+      "seconds": 23.62
+    },
+    "gleam": {
+      "cache_creation_tokens": 13386,
+      "cache_read_tokens": 0,
+      "input_tokens": 8,
+      "output_tokens": 5773,
+      "requests": 4,
+      "seconds": 46.96
+    },
+    "go": {
+      "cache_creation_tokens": 5087,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2233,
+      "requests": 2,
+      "seconds": 18.483
+    },
+    "haskell": {
+      "cache_creation_tokens": 5232,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2198,
+      "requests": 2,
+      "seconds": 18.923
+    },
+    "java": {
+      "cache_creation_tokens": 5115,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2134,
+      "requests": 2,
+      "seconds": 19.545
+    },
+    "javascript": {
+      "cache_creation_tokens": 5085,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2011,
+      "requests": 2,
+      "seconds": 19.117
+    },
+    "julia": {
+      "cache_creation_tokens": 5118,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1989,
+      "requests": 2,
+      "seconds": 21.052
+    },
+    "kotlin": {
+      "cache_creation_tokens": 5185,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1937,
+      "requests": 2,
+      "seconds": 17.514
+    },
+    "lua": {
+      "cache_creation_tokens": 5122,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2084,
+      "requests": 2,
+      "seconds": 21.393
+    },
+    "ocaml": {
+      "cache_creation_tokens": 5138,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2072,
+      "requests": 2,
+      "seconds": 20.609
+    },
+    "perl": {
+      "cache_creation_tokens": 5075,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1680,
+      "requests": 2,
+      "seconds": 16.268
+    },
+    "php": {
+      "cache_creation_tokens": 5134,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2102,
+      "requests": 2,
+      "seconds": 17.949
+    },
+    "python": {
+      "cache_creation_tokens": 5089,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1919,
+      "requests": 2,
+      "seconds": 19.118
+    },
+    "r": {
+      "cache_creation_tokens": 5183,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1948,
+      "requests": 2,
+      "seconds": 19.21
+    },
+    "ruby": {
+      "cache_creation_tokens": 5105,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1698,
+      "requests": 2,
+      "seconds": 17.268
+    },
+    "rust": {
+      "cache_creation_tokens": 5136,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2118,
+      "requests": 2,
+      "seconds": 18.33
+    },
+    "scala": {
+      "cache_creation_tokens": 5187,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1997,
+      "requests": 2,
+      "seconds": 18.217
+    },
+    "swift": {
+      "cache_creation_tokens": 5201,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2068,
+      "requests": 2,
+      "seconds": 19.523
+    },
+    "typescript": {
+      "cache_creation_tokens": 5313,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2148,
+      "requests": 2,
+      "seconds": 19.962
+    },
+    "zig": {
+      "cache_creation_tokens": 5155,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 2543,
+      "requests": 2,
+      "seconds": 20.947
+    }
+  },
+  "model": "claude-sonnet-5-5",
+  "parts": 2,
+  "parts_generated": 2,
+  "published_at": "2026-12-09T20:37:19+00:00",
+  "title": "Word Pass",
+  "year": 2026
+}
