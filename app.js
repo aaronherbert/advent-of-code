@@ -290,6 +290,40 @@
     return list;
   }
 
+  // A small, safe subset of Markdown for the lessons learned: ### headings, "- " bullets, paragraphs,
+  // `code` and **bold**. Built with DOM nodes and textContent, never innerHTML.
+  function inline(text) {
+    var out = [];
+    text.split(/(`[^`]+`|\*\*[^*]+\*\*)/).forEach(function (bit) {
+      if (!bit) return;
+      if (bit[0] === "`") out.push(h("code", { text: bit.slice(1, -1) }));
+      else if (bit.slice(0, 2) === "**") out.push(h("strong", { text: bit.slice(2, -2) }));
+      else out.push(bit);
+    });
+    return out;
+  }
+  function markdown(md) {
+    var box = h("div", { class: "prose" }), list = null, para = [];
+    function flush() {
+      if (para.length) { box.appendChild(h("p", null, inline(para.join(" ")))); para = []; }
+    }
+    md.split(/\r?\n/).forEach(function (line) {
+      var t = line.trim(), m;
+      if (!t) { flush(); list = null; return; }
+      if ((m = t.match(/^#{1,6}\s+(.*)$/))) { flush(); list = null; box.appendChild(h("h4", { text: m[1].replace(/\*\*/g, "") })); return; }
+      if ((m = t.match(/^[-*]\s+(.*)$/))) {
+        flush();
+        if (!list) { list = h("ul"); box.appendChild(list); }
+        list.appendChild(h("li", null, inline(m[1])));
+        return;
+      }
+      list = null;
+      para.push(t);
+    });
+    flush();
+    return box;
+  }
+
   var HOW = { verified: "Accepted by adventofcode.com", given: "Checked by hand", consensus: "Most languages agree", none: "No reference yet" };
 
   function dayPage(year, day) {
@@ -352,6 +386,11 @@
     ];
     wrap.appendChild(h("div", { class: "panel", style: "margin-top:14px" }, h("div", { class: "toolbar" }, legend()),
       table(cols, v.rows, "rank", 1)));
+
+    if (v.lessons) {
+      wrap.appendChild(h("h3", { text: "Lessons learned" }));
+      wrap.appendChild(h("div", { class: "panel lessons" }, markdown(v.lessons)));
+    }
 
     var rn = v.runner || {};
     var parts = [];
